@@ -1,0 +1,15 @@
+# Instance 3 - DIFFICILE : deux branches de dependances mènent a un conflit.
+# Attendu : NON installable (suite exige transitivement libv2 ET libv3, incompatibles).
+
+installed:
+install: suite
+
+depends: suite -> core
+depends: suite -> plugin
+depends: core -> libv2
+depends: plugin -> ext
+depends: ext -> libv3
+depends: suite -> theme | theme-lite
+depends: theme -> libv3
+depends: theme-lite -> libv2
+conflicts: libv2 libv3

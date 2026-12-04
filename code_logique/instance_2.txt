@@ -1,0 +1,11 @@
+# Instance 2 - MOYEN : dependance disjonctive + conflit ; il faut choisir le bon paquet.
+# Attendu : INSTALLABLE (via net-b : net-a exige sslv1, incompatible avec sslv3 deja installe).
+
+installed: sslv3
+install: browser
+
+depends: browser -> render
+depends: browser -> net-a | net-b
+depends: net-a -> sslv1
+depends: net-b -> sslv3
+conflicts: sslv1 sslv3

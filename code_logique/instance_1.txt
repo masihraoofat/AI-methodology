@@ -1,0 +1,17 @@
+# Instance 1 - FACILE : dependances simples, aucun conflit.
+# Attendu : INSTALLABLE.
+#
+# Format :
+#   installed: <paquet> <paquet> ...     (paquets deja presents ; peut etre vide)
+#   install:   <paquet>                  (paquet a installer)
+#   depends:   <p> -> <q1> | <q2> | ...  (p requiert au moins un des qi)
+#   conflicts: <p> <r>                   (p et r sont incompatibles)
+# Les lignes commencant par # sont des commentaires.
+
+installed: base
+install: editor
+
+depends: editor -> libc
+depends: editor -> ui
+depends: ui -> libc
+depends: libc -> base

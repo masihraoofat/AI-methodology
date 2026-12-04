@@ -1,0 +1,131 @@
+# Instance 4 - GRANDE ECHELLE : ~100 paquets (dependances definies + conflits).
+# Attendu : INSTALLABLE.
+# Genere de facon deterministe ; sert de test de passage a l'echelle.
+
+installed:
+install: p00
+
+depends: p00 -> p01
+depends: p01 -> p02
+depends: p01 -> p46
+depends: p02 -> p03
+depends: p03 -> p04
+depends: p03 -> p16
+depends: p04 -> p05
+depends: p05 -> p06
+depends: p06 -> p07
+depends: p07 -> p08
+depends: p07 -> p33
+depends: p08 -> p09
+depends: p09 -> p10
+depends: p09 -> p40
+depends: p10 -> p11
+depends: p11 -> p12
+depends: p12 -> p13
+depends: p12 -> p24
+depends: p13 -> p14
+depends: p13 -> p57
+depends: p14 -> p15
+depends: p14 -> p50
+depends: p15 -> p16
+depends: p16 -> p17
+depends: p16 -> p44
+depends: p17 -> p18
+depends: p18 -> p19
+depends: p19 -> p20
+depends: p19 -> p51
+depends: p20 -> p21
+depends: p21 -> p22
+depends: p22 -> p23
+depends: p22 -> p23
+depends: p23 -> p24
+depends: p24 -> p25
+depends: p25 -> p26
+depends: p26 -> p27
+depends: p27 -> p28
+depends: p27 -> p42
+depends: p28 -> p29
+depends: p28 -> p31
+depends: p29 -> p30
+depends: p29 -> p46
+depends: p30 -> p31
+depends: p30 -> p55
+depends: p31 -> p32
+depends: p31 -> p42
+depends: p32 -> p33
+depends: p32 -> p46
+depends: p33 -> p34
+depends: p33 -> p59
+depends: p34 -> p35
+depends: p34 -> p39
+depends: p35 -> p36
+depends: p35 -> p36
+depends: p36 -> p37
+depends: p36 -> p57
+depends: p37 -> p38
+depends: p37 -> p44
+depends: p38 -> p39
+depends: p38 -> p41
+depends: p39 -> p40
+depends: p40 -> p41
+depends: p41 -> p42
+depends: p41 -> p51
+depends: p42 -> p43
+depends: p42 -> p57
+depends: p43 -> p44
+depends: p44 -> p45
+depends: p44 -> p48
+depends: p45 -> p46
+depends: p45 -> p59
+depends: p46 -> p47
+depends: p46 -> p51
+depends: p47 -> p48
+depends: p48 -> p49
+depends: p49 -> p50
+depends: p49 -> p50
+depends: p50 -> p51
+depends: p50 -> p55
+depends: p51 -> p52
+depends: p51 -> p57
+depends: p52 -> p53
+depends: p52 -> p53
+depends: p53 -> p54
+depends: p54 -> p55
+depends: p54 -> p58
+depends: p55 -> p56
+depends: p55 -> p58
+depends: p56 -> p57
+depends: p57 -> p58
+depends: p58 -> p59
+depends: p63 -> p98
+depends: p64 -> p79
+depends: p65 -> p69
+depends: p66 -> p87
+depends: p71 -> p72
+depends: p73 -> p75
+depends: p75 -> p84
+depends: p76 -> p88
+depends: p77 -> p95
+depends: p78 -> p83
+depends: p79 -> p90
+depends: p80 -> p95
+depends: p81 -> p94
+depends: p82 -> p94
+depends: p84 -> p90
+depends: p87 -> p90
+depends: p90 -> p97
+depends: p93 -> p99
+depends: p95 -> p98
+depends: p97 -> p99
+conflicts: p98 p83
+conflicts: p82 p80
+conflicts: p63 p73
+conflicts: p88 p93
+conflicts: p76 p99
+conflicts: p96 p83
+conflicts: p89 p75
+conflicts: p73 p97
+conflicts: p76 p92
+conflicts: p78 p66
+conflicts: p93 p91
+conflicts: p95 p97
